@@ -7,9 +7,10 @@
     "node": "18.x"
   },
   "scripts": {
-    "dev": "npx vite",
-    "build": "npx vite build",
-    "preview": "npx vite preview --host 0.0.0.0 --port 10000"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 3000",
+    "start": "vite preview --host 0.0.0.0 --port 3000"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.3",
@@ -53,7 +54,8 @@
     "recharts": "^2.15.2",
     "sonner": "^2.0.3",
     "tailwind-merge": "^2.5.4",
-    "vaul": "^1.1.2"
+    "vaul": "^1.1.2",
+    "vite": "latest"
   },
   "devDependencies": {
     "@types/node": "^20.10.0",
